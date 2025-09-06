@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.csproj.user
+
+# Rider
+.idea/
+
+# Node/npm (if any)
+node_modules/
+
+# Logs
+*.log
